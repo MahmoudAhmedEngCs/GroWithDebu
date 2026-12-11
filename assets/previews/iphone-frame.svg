@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 884">
+  <defs>
+    <linearGradient id="titanium">
+      <stop stop-color="#24282b"/>
+      <stop offset=".03" stop-color="#b3b7b8"/>
+      <stop offset=".065" stop-color="#505658"/>
+      <stop offset=".92" stop-color="#393d40"/>
+      <stop offset=".975" stop-color="#8e949a"/>
+      <stop offset="1" stop-color="#222629"/>
+    </linearGradient>
+    <linearGradient id="keys">
+      <stop stop-color="#262a2d"/>
+      <stop offset=".58" stop-color="#71777a"/>
+      <stop offset="1" stop-color="#292d31"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 162h-3a4 4 0 0 0-4 4v39a4 4 0 0 0 4 4h3zm0 72h-3a4 4 0 0 0-4 4v63a4 4 0 0 0 4 4h3zm0 89h-3a4 4 0 0 0-4 4v63a4 4 0 0 0 4 4h3zm404-60h3a4 4 0 0 1 4 4v86a4 4 0 0 1-4 4h-3z" fill="url(#keys)" stroke="#1c2022" stroke-width="1.5"/>
+  <path d="M79 9h274c35.9 0 65 29.1 65 65v736c0 35.9-29.1 65-65 65H79c-35.9 0-65-29.1-65-65V74C14 38.1 43.1 9 79 9Zm-3 11c-30.4 0-55 24.6-55 55v734c0 30.4 24.6 55 55 55h280c30.4 0 55-24.6 55-55V75c0-30.4-24.6-55-55-55Z" fill="url(#titanium)" fill-rule="evenodd" stroke="#222529" stroke-width="2"/>
+  <rect x="18" y="15" width="396" height="854" rx="60" fill="none" stroke="#131518" stroke-width="5"/>
+  <rect x="21" y="20" width="390" height="844" rx="55" fill="none" stroke="#080a0c" stroke-width="3"/>
+  <path d="M36 25c9-7 20-12 34-13m292 859c13-2 24-8 33-17M415 113v41M17 783v32" fill="none" stroke="#d0d4d5" stroke-width="1.4" opacity=".62"/>
+  <path d="M15 103h6m390 43h6M15 768h6m390 40h6" stroke="#0d1113" stroke-width="2.5"/>
+  <rect x="157" y="33" width="118" height="31" rx="15.5" fill="#090a0c"/>
+  <circle cx="258.7" cy="48.5" r="5.4" fill="#141922"/>
+  <circle cx="258.7" cy="48.5" r="2.25" fill="#293951"/>
+  <circle cx="257.8" cy="47.7" r=".9" fill="#657694" opacity=".8"/>
+  <rect x="168" y="850" width="96" height="4" rx="2" fill="#151719" stroke="#f6f6f0" stroke-opacity=".6" stroke-width="1"/>
+</svg>

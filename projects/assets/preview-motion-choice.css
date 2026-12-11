@@ -1,0 +1,32 @@
+.motion-preference{
+  min-height:44px;display:inline-flex;align-items:center;gap:.35rem;
+  border:0;background:none;color:inherit;padding:0 .28rem;
+  font:inherit;cursor:pointer;text-transform:none;white-space:nowrap
+}
+.motion-preference span{font-size:.91em;text-decoration:underline;text-underline-offset:.24em}
+.motion-preference[aria-pressed="true"] span{color:#b9d971}
+.preview-tools{display:flex;justify-content:flex-end;font:700 .8rem/1.2 Arial,sans-serif}
+.preview-tools .motion-preference[aria-pressed="true"] span{color:#485126}
+.motion-preference:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+@media(max-width:680px){
+  .switcher{column-gap:.25rem;padding-inline:.35rem}
+  .switcher a,.switcher .motion-preference{font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){
+  :root[data-motion-choice="on"] .store{animation:store-in 480ms ease-out both}
+  :root[data-motion-choice="on"] .store:nth-child(2){animation-delay:70ms}
+  :root[data-motion-choice="on"] .store:nth-child(3){animation-delay:140ms}
+  :root[data-motion-choice="on"] .sublevel .feature h1{animation:printed-heading 480ms cubic-bezier(.2,.7,.25,1) both}
+  :root[data-motion-choice="on"] .rewind .feature figure{animation:sleeve-in 520ms cubic-bezier(.2,.7,.25,1) both}
+  :root[data-motion-choice="on"] .patina .feature figure{animation:room-in 680ms ease-out both}
+  :root[data-motion-choice="on"] .sleeve-disc{transition:transform 520ms cubic-bezier(.2,.65,.25,1)}
+  :root[data-motion-choice="on"] .photo-dialog[open]{animation:dialog-in 200ms ease-out both}
+  :root[data-motion-choice="on"] .bag-dialog[open]{animation:bag-slide 270ms cubic-bezier(.22,.7,.32,1) both}
+}
+:root[data-motion-choice="off"] :is(.store,.feature h1,.feature figure,.store-dialog[open]),
+:root[data-motion-choice="off"] .store-dialog[open]::backdrop{
+  animation:none
+}
+:root[data-motion-choice="off"] :is(.sleeve-disc,.tile a img,.pill,.photo-zoom,.quantity-stepper button){transition:none}
+:root[data-motion-choice="off"]::view-transition-old(root),
+:root[data-motion-choice="off"]::view-transition-new(root){animation-duration:0s}
