@@ -78,8 +78,7 @@ a:hover .chevron { translate: 4px; }
 .x2k-preview { background: #b3a4fc; }
 .field-preview { background: #d3d8bd; --phone-paper: #eeebdf; }
 .night-preview { background: #523239; --phone-paper: #141214; }
-.patina-preview { background: #e5c9a6; --phone-paper: #1b1b1d; }
-.rewind-preview { background: #d1c3ed; --phone-paper: #1b1b1d; }
+.rmad-preview { background: #201916; --phone-paper: #121212; }
 .phone-frame { position: relative; aspect-ratio: 432 / 884; filter: drop-shadow(1px 3px 3px #100b135e); }
 .phone-frame::before { content: ""; position: absolute; inset: 2.262% 4.861%; border-radius: 14.1% / 6.5%; background: var(--phone-paper,#fff); }
 .phone-frame::after { content: ""; position: absolute; inset: 0; z-index: 1; background: url("previews/iphone-frame.svg") center / 100% 100% no-repeat; pointer-events: none; }
