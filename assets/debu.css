@@ -197,3 +197,5 @@ body:has(.whatsapp-float) .footer { margin-bottom: 59px; }
   75% { transform: rotate(8deg) scale(1.08); }
   79% { transform: rotate(-5deg); }
 }
+
+.site-wordmark { width: 105px; height: auto; object-fit: contain; }
