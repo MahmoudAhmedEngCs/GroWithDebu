@@ -5,7 +5,7 @@
   const track = portfolio.querySelector('.moving-track');
   const band = portfolio.querySelector('.moving-band');
   const group = track.firstElementChild;
-  const letters = [...portfolio.querySelectorAll('.opening-phrase .wordmark-letter')];
+  const letters = [...portfolio.querySelectorAll('#main-title .wordmark-letter')];
   const motionButton = portfolio.querySelector('.motion-toggle');
   let typing = [];
   let scrollFrame;
