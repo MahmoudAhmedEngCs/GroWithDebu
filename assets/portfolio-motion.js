@@ -6,8 +6,6 @@
   const band = portfolio.querySelector('.moving-band');
   const group = track.firstElementChild;
   const letters = [...portfolio.querySelectorAll('#main-title .wordmark-letter')];
-  const motionButton = portfolio.querySelector('.motion-toggle');
-  let typing = [];
   let scrollFrame;
 
   function sizeMarquee() {
@@ -25,22 +23,15 @@
     const erase = write + span + 1900;
     const duration = erase + span + 440;
 
-    return letters.map((letter, index) => {
+    letters.forEach((letter, index) => {
       const show = write + index * step;
       const hide = erase + (letters.length - 1 - index) * step;
       const frames = [[0, 0], [show, 0], [show + fade, 1], [hide, 1], [hide + fade, 0], [duration, 0]];
-      return letter.animate(
+      letter.animate(
         frames.map(([time, opacity]) => ({ offset: time / duration, opacity })),
         { duration, iterations: Infinity },
       );
     });
-  }
-
-  function applyMotion(playing) {
-    portfolio.dataset.portfolioMotion = playing ? 'running' : 'paused';
-    motionButton.textContent = playing ? 'Pause animations' : 'Play animations';
-    for (const animation of typing) animation.cancel();
-    typing = playing ? typeAndErase() : [];
   }
 
   function scrollToSection(link, target) {
@@ -54,7 +45,7 @@
     if (location.hash !== hash) history.pushState(null, '', hash);
     if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
     target.focus({ preventScroll: true });
-    if (portfolio.dataset.portfolioMotion === 'paused' || Math.abs(end - start) < 2) {
+    if (Math.abs(end - start) < 2) {
       window.scrollTo({ top: end, behavior: 'instant' });
       return;
     }
@@ -74,10 +65,9 @@
   const observer = new ResizeObserver(sizeMarquee);
   observer.observe(band);
   observer.observe(group);
-  applyMotion(true);
-  motionButton.hidden = false;
+  portfolio.dataset.portfolioMotion = 'running';
+  typeAndErase();
 
-  motionButton.addEventListener('click', () => applyMotion(portfolio.dataset.portfolioMotion !== 'running'));
   for (const event of ['wheel', 'touchstart', 'keydown']) {
     window.addEventListener(event, () => cancelAnimationFrame(scrollFrame), { passive: true });
   }
