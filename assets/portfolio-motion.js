@@ -18,7 +18,7 @@
 
   function typeAndErase() {
     const step = 72;
-    const fade = reducedMotion.matches ? 145 : 65;
+    const fade = 35;
     const write = 100;
     const span = (letters.length - 1) * step + fade;
     const erase = write + span + 1900;

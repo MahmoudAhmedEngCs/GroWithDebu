@@ -417,7 +417,7 @@
 [dir="rtl"] .project-image { direction: ltr; }
 .opening h1 > .opening-phrase-rtl {
   width: fit-content;
-  animation: arabic-title-typing 4.25s var(--motion-ease) infinite;
+  animation: arabic-title-typing 4.25s steps(13, end) infinite;
 }
 @keyframes arabic-title-typing {
   0%, 3%, 88%, 100% { clip-path: inset(0 0 0 100%); }
