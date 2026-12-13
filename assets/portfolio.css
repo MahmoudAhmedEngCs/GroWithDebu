@@ -126,6 +126,7 @@
 }
 .portfolio .social-dock a {
   position: relative;
+  inset: auto;
   display: grid;
   place-items: center;
   width: 46px;
