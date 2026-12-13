@@ -4,14 +4,23 @@
   if (!picker || !gallery) return;
 
   const buttons = [...picker.querySelectorAll('[data-preview-mode]')];
+  const arrows = [...picker.querySelectorAll('[data-preview-target]')];
   function showPreview(view) {
     gallery.dataset.previewView = view;
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.previewMode === view));
     }
+    for (const arrow of arrows) {
+      arrow.setAttribute('aria-disabled', String(arrow.dataset.previewTarget === view));
+    }
   }
   for (const button of buttons) {
     button.addEventListener('click', () => showPreview(button.dataset.previewMode));
+  }
+  for (const arrow of arrows) {
+    arrow.addEventListener('click', () => {
+      if (arrow.getAttribute('aria-disabled') === 'false') showPreview(arrow.dataset.previewTarget);
+    });
   }
   picker.hidden = false;
 
