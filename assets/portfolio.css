@@ -31,7 +31,13 @@
 .pill-blue:hover { background: var(--paper); }
 .pill span { font-size: 1.1rem; }
 
-.opening { background: var(--night); color: var(--paper); }
+.opening {
+  color: var(--paper);
+  background-color: var(--night);
+  background-image: linear-gradient(90deg, #15191d33 0%, #15191d0a 53%, #15191d97 100%), url("debu-hero-studio.webp");
+  background-size: cover;
+  background-position: center, center 68%;
+}
 .opening-grid {
   position: relative; display: grid; grid-template-columns: minmax(0, 2.65fr) minmax(0, 1fr);
   align-items: end; gap: clamp(24px, 5vw, 70px); min-height: 390px;
@@ -155,6 +161,10 @@
 
 @media (max-width: 680px) {
   .navigation { min-height: 65px; }
+  .opening {
+    background-image: linear-gradient(90deg, #15191dba 0%, #15191d58 100%), url("debu-hero-studio.webp");
+    background-position: center, 73% center;
+  }
   .opening-grid { grid-template-columns: 1fr; min-height: 0; padding-block: 52px 31px; }
   .opening h1 { font-size: clamp(3.7rem, 12.4vw, 5.5rem); }
   .opening-details { max-width: 36ch; padding-top: 14px; }
